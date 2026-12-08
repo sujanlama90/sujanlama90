@@ -68,15 +68,6 @@ I believe in writing clean code, understanding the fundamentals, and improving t
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sujanlama90&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujanlama90&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most used languages"/>
-</p>
-
----
-
 ## 💻 My Developer Mindset
 
 ```python
